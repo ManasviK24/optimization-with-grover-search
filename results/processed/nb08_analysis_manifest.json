@@ -1,0 +1,181 @@
+{
+  "schema_version": 2,
+  "upstream_manifest_sha256": "d46479883bf73dcd72d27952fd546581afff7600999eaf143eb64394e6caf5a3",
+  "source_sha256": "ab77056bc3016b34b82bd8fa59358cc542e6f2d84c7dbdaaf451729024eed0cc",
+  "ensemble_sha256": "928be61f5f8d4b7410818615c797a114329bd62381d31548776f58e210e9a88b",
+  "bootstrap_seed": 80801,
+  "bootstrap_reps": 5000,
+  "python": "3.12.0",
+  "numpy": "2.4.2",
+  "matplotlib": "3.10.8",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "files": {
+    "nb08_size_summary.csv": {
+      "rows": 4,
+      "sha256": "e378fa30f2d0837979ee27dd07b8932945b56f74ffbfafa8dcddd28c437bacac"
+    },
+    "nb08_exact_moments.csv": {
+      "rows": 288,
+      "sha256": "7cb5137dfaeda6b7916483cf174fe068889ba0495bfb88c1baafab1a99b76171"
+    },
+    "nb08_variance_decomposition.csv": {
+      "rows": 36,
+      "sha256": "30aae15e14e0740acb986a7cd7ec23c4bbeb6d9a027f570f90b278ae9caf3e0c"
+    },
+    "nb08_first_arrival_quantiles.csv": {
+      "rows": 12,
+      "sha256": "3b2d635c1793ea7266ea8a1b69041739ea95010ff1245127f3e6d349f0718313"
+    },
+    "nb08_graph_features.csv": {
+      "rows": 288,
+      "sha256": "248bc2207dbeb878ba7a6149f86d41d727a6f78827dc12b9182fd0ef9e005d40"
+    },
+    "nb08_cost_contributions.csv": {
+      "rows": 288,
+      "sha256": "5d1ee11ce6529db87100c200c81f762340b7f2ea1ff09f91bc213e85c3d899dd"
+    },
+    "nb08_cost_contribution_summary.csv": {
+      "rows": 4,
+      "sha256": "d1f2662be6b08a276a8fabbd4f4794b6f6338b4e4bb2186215b8d425ad1b08f7"
+    },
+    "nb08_structure_correlations.csv": {
+      "rows": 7,
+      "sha256": "fe108b2a52ab27760497ac5842fca932179f852a28650d83a9db188be10ea3b7"
+    },
+    "nb08_regression_validation.csv": {
+      "rows": 3,
+      "sha256": "f5c7956b50a60f3cc61fdacd7fb4e1fd87dec903cbaf7da64b803f8a4698c4c8"
+    },
+    "nb08_matched_graphs.csv": {
+      "rows": 2,
+      "sha256": "c9ab4507c51c343000e7f114b4614625a5b670677fdcca484809d711e634f379"
+    },
+    "nb08_reliability_summary.csv": {
+      "rows": 24,
+      "sha256": "1f227c4b984b510db6503b05666f30ea63a2469a72c0249b7fbf1a1642784df2"
+    },
+    "nb08_quality_summary.csv": {
+      "rows": 12,
+      "sha256": "1f7c44ca0fdeb50687e04e8302f125c1a344498fcd7b80644073dcc1c5d1ec7f"
+    },
+    "nb08_common_budget_summary.csv": {
+      "rows": 4,
+      "sha256": "fd59a68938795259b6886ba7b359455719c696f64c7496f33466ccf289263201"
+    },
+    "nb08_trial_validation.csv": {
+      "rows": 5,
+      "sha256": "6d55d8bb3299473ce27c4fe362a970b8a3a392e56bc87c9f587ef7882b7e250f"
+    },
+    "nb08_adjacent_slopes.csv": {
+      "rows": 54,
+      "sha256": "713c38ff12b3f9ab409ebd7d9b2d98313a2202f95b6e6edbc4cd151147ddda23"
+    },
+    "nb08_variance_agreement.csv": {
+      "rows": 1,
+      "sha256": "11787a047ad20689ea85f193e34b7cc72c67e20e3fde60b4717fa97e2a7de538"
+    },
+    "nb08_covariance_summary.csv": {
+      "rows": 4,
+      "sha256": "b3a753c2f493d4b804b1a07a521ce1498dde0cd3083d8ab6fce04d996f6c08fd"
+    },
+    "nb08_grouped_fold_assignments.csv": {
+      "rows": 288,
+      "sha256": "9d03e31d317660b3cb60321eed428a5de719a9ec42788481d6994061db7b55bc"
+    },
+    "nb08_grouped_regression_validation.csv": {
+      "rows": 3,
+      "sha256": "330ae4b9b81c87113fe32bc84c8b8d5c149b908d10287d69204a78a75bb3eef4"
+    },
+    "nb08_matched_level_costs.csv": {
+      "rows": 12,
+      "sha256": "c905fc0c2b5d8a0b2f8acef1d7bc64c92d0f26e9dcd15cae16aa2ca94642871d"
+    },
+    "nb08_reliability_exceptions.csv": {
+      "rows": 93,
+      "sha256": "04a3c3d304256b0d97ca1de03eb346dc22222a85576085e33309a526c52f98c4"
+    },
+    "nb08_reliability_exception_summary.csv": {
+      "rows": 6,
+      "sha256": "87ea18e9e1ddf1f77ac42b6a32a849e33b70d80a09c9baf22804209bd199bf1c"
+    },
+    "nb08_graph_quality.csv": {
+      "rows": 864,
+      "sha256": "d9f6c0ce42e6840f7e39738e5604c74b9d421f12ebbd70f2a3afaa18febf36cc"
+    }
+  },
+  "analysis_config": {
+    "grouped_fold_seed": 80802,
+    "folds": 4,
+    "grouping": "N and ordered objective multiplicities",
+    "quantile_method": "linear and inverse empirical CDF",
+    "max_moment_elements": 4194304,
+    "reliability_targets": [
+      0.5,
+      0.9,
+      0.95
+    ],
+    "query_weights": [
+      1,
+      2
+    ],
+    "budget_multipliers": [
+      2,
+      4,
+      8
+    ],
+    "quality_reference": "uniform sampling without replacement",
+    "moment_chain_dimensions": [
+      4,
+      8
+    ],
+    "moment_chain_comparisons": 272,
+    "boundary_checks": 24,
+    "quality_checks": 22
+  },
+  "notebook_source_scope": "Saved notebook cells on disk (excludes outputs and execution counts)",
+  "notebook_source_sha256": "fc0df575daa1379aa903307430bfb5e44731d0139a73f9e11711142bbdda3cfe",
+  "figures": {
+    "nb08_query_scaling.png": {
+      "sha256": "e093accbebb8cad08ad4e2430cfc37ec5b0f67655a13ff102bf51ac575aeda74"
+    },
+    "nb08_scaling_intervals.png": {
+      "sha256": "b2323494e57ec0ec102a1ddc41038d48f3f7140abcb47d706ee0d08ba5a71f61"
+    },
+    "nb08_normalized_cost_and_slopes.png": {
+      "sha256": "dc52eb1788c41367812d194ddcf8bac3b64c22d52d27932cbedb880f3d6e3e20"
+    },
+    "nb08_second_moment_verification.png": {
+      "sha256": "6373b65b99e7d73202c7e3941027696da5d568f0019f4d587cc7b5db778568db"
+    },
+    "nb08_phase_verification_correlation.png": {
+      "sha256": "15f03af4a0289f777f8a8f0160a236e9df10243b8f330b4cd7ad8769e41bcaed"
+    },
+    "nb08_variance_decomposition.png": {
+      "sha256": "b37b9ca71d2b5fe251686da75c7afb315366e4e1ca7a51c3893e7efe1da1ed14"
+    },
+    "nb08_first_arrival_distributions.png": {
+      "sha256": "ac2a7b58fd7ef5484cb2cfcb42af494cc11d416747177c3b3231346e3c1d4d4a"
+    },
+    "nb08_improving_fraction_contributions.png": {
+      "sha256": "90858c96dff79a912842d189e6f567cc6b40da820dd32d3c3d9c107d47357f68"
+    },
+    "nb08_optimal_fraction_cost.png": {
+      "sha256": "53f2374d3097a86537ae083df69d99a78f77b269e28ab11b51d5d41bfc275879"
+    },
+    "nb08_matched_graph_histograms.png": {
+      "sha256": "d8f0450b7ba4b04e0a38bcac5de49c02200cb49b4a41b32d74d65e4533db539a"
+    },
+    "nb08_equal_reliability.png": {
+      "sha256": "d996598017670371701c1f289e5559121c7484cb514c840158ca5d76de3befd7"
+    },
+    "nb08_bounded_success.png": {
+      "sha256": "d520429a830d6a1b0c8b0e761d6c91ef5495e5ff3d9b616b0bb8004cc4adc544"
+    },
+    "nb08_matched_solution_quality.png": {
+      "sha256": "6a89e0429ac7413f850d370b7066aad560e474ebbe1a123d15a0b475db93bf7c"
+    },
+    "nb08_common_budget_by_size.png": {
+      "sha256": "8a18b27e38303ea4ee689c4ede4a35f4f646d61591e35dc4ab4a820e5fc55853"
+    }
+  }
+}

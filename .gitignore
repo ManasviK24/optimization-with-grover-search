@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+*.pyc
+*.pyo
+.DS_Store
+Thumbs.db
+results/.nb07_stage_*/
+results/processed/.nb08_stage_*/

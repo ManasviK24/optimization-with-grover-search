@@ -1,0 +1,6 @@
+dataset,configurations,records,returned_cuts_checked
+first_arrival,288,28800,28800
+bounded,1728,69120,69120
+target,288,11520,11520
+replication,288,28800,28800
+common_heldout,144,14400,14400

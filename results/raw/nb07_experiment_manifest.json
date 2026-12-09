@@ -1,0 +1,161 @@
+{
+  "schema_version": 2,
+  "graph_schema": "Notebook 05 graph ensemble v1",
+  "config": {
+    "master_seed": 70701,
+    "first_trials": 100,
+    "bounded_trials": 40,
+    "target_trials": 40,
+    "multipliers": [
+      2,
+      4,
+      8
+    ],
+    "targets": [
+      0.5,
+      0.9,
+      0.95
+    ],
+    "phase_weights": [
+      1,
+      2
+    ],
+    "growth": 1.2,
+    "dense_safeguard": false,
+    "backend": "probability",
+    "reduced": true,
+    "validation_target": 0.9,
+    "validation_phase_weight": 2,
+    "bootstrap_reps": 5000,
+    "replication_trials": 100,
+    "heldout_trials": 100,
+    "calibration_candidates": [
+      2,
+      4,
+      8
+    ],
+    "calibration_target": 0.9
+  },
+  "fixed_algorithm": {
+    "growth": 1.2,
+    "dense_safeguard": false,
+    "backend": "probability",
+    "reduced": true
+  },
+  "source_sha256": "ab77056bc3016b34b82bd8fa59358cc542e6f2d84c7dbdaaf451729024eed0cc",
+  "ensemble_sha256": "928be61f5f8d4b7410818615c797a114329bd62381d31548776f58e210e9a88b",
+  "notebook_source_sha256": "b4f318c77563f618ca662ce923a9a60f32c4ee337f5b30878c5d88612edf0c61",
+  "python": "3.12.0",
+  "numpy": "2.4.2",
+  "matplotlib": "3.10.8",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "seed_streams": {
+    "1": "quantum first arrival",
+    "2": "classical first arrival",
+    "3": "bounded",
+    "4": "target validation",
+    "5": "targeted replication",
+    "6": "held out common policy",
+    "7": "graph bootstrap"
+  },
+  "seed_formula": "SeedSequence(master_seed, stream, sorted graph position, optional phase weight and configuration, trial)",
+  "chosen_common_multiplier": 8,
+  "files": {
+    "results/raw/nb07_first_arrival_trials.csv": {
+      "rows": 28800,
+      "sha256": "bbd602c084d1de325c1b4dc6ee53b43c8ff822ba2c16c9294fbbe70cb4e495a2"
+    },
+    "results/raw/nb07_bounded_trials.csv": {
+      "rows": 69120,
+      "sha256": "28fce6eeae02e2c13bae857327a7789e973c1ae17854ea6ec35a9b33d0cead85"
+    },
+    "results/raw/nb07_target_trials.csv": {
+      "rows": 11520,
+      "sha256": "ecbfcb418f7ca5d2c1771dbba27a3dfc96df68904daf2272d2f63fd6c3357dc2"
+    },
+    "results/processed/nb07_first_arrival_graph_summary.csv": {
+      "rows": 288,
+      "sha256": "01d0f409f144b44112acabbc062511c73870c662199deecd10797d38cd11d01a"
+    },
+    "results/processed/nb07_first_arrival_ensemble_summary.csv": {
+      "rows": 12,
+      "sha256": "06ebd1e50d37c3ce753ae5952006173306c52b2f61c45c1a7ccaf2e72d8ae51e"
+    },
+    "results/processed/nb07_bounded_graph_summary.csv": {
+      "rows": 1728,
+      "sha256": "c381bc37c109a20229047df425f1b61975175149f1aaf47a38b5317b499eba76"
+    },
+    "results/processed/nb07_bounded_ensemble_summary.csv": {
+      "rows": 72,
+      "sha256": "4a0084ad85f2a4d64a764b8168a2779f6a6523cbb1b76ec99e2740b5d5ec2f9e"
+    },
+    "results/processed/nb07_reliability_graph_summary.csv": {
+      "rows": 1728,
+      "sha256": "ad01fba1630bcfd64d0e00ee987cf3416d3d0a1bd513c1ad9b63bf8642e0fefd"
+    },
+    "results/processed/nb07_reliability_ensemble_summary.csv": {
+      "rows": 72,
+      "sha256": "97f63065671445b14b549ca2cb6141ab8851e9263b6c8d8a563ce8bf3ab913af"
+    },
+    "results/processed/nb07_exact_success_curves.csv": {
+      "rows": 98208,
+      "sha256": "50a183f2a2529631feb7f443b4e2684131eaa278790dca00cb52bc6fd78db95f"
+    },
+    "results/processed/nb07_target_validation_summary.csv": {
+      "rows": 288,
+      "sha256": "4733fe71e5a14b8d7b17f23dc6e6eb8639ed6ec5d3a107ae37b79a1df9b58fae"
+    },
+    "results/processed/nb07_scaling_descriptive.csv": {
+      "rows": 9,
+      "sha256": "c8601c5b623b8f84ee809ee0551175be66901b00361ee73bc3bf3956115c66c9"
+    },
+    "results/raw/nb07_replication_trials.csv": {
+      "rows": 28800,
+      "sha256": "f99fe518c05f1477726629a2474a13343a507c37b8a431fbe139383b325a3581"
+    },
+    "results/processed/nb07_replication_summary.csv": {
+      "rows": 288,
+      "sha256": "d0378966e1c69c21a6765f485a971ef5d9906227700cb9fe9041a51fdaee76bb"
+    },
+    "results/processed/nb07_component_scaling.csv": {
+      "rows": 12,
+      "sha256": "5c5a9c23e40e2f5065e3c8a227fc2138e1e06024e0e97728d221aa5a8641a4d1"
+    },
+    "results/processed/nb07_bootstrap_scaling.csv": {
+      "rows": 66,
+      "sha256": "02b3fa89e606c916f2581364ed708a80282924e84f4d4e451772fcb88ca78745"
+    },
+    "results/processed/nb07_adjacent_slopes.csv": {
+      "rows": 198,
+      "sha256": "118e3d9184265e8e559f0eb33f3a9939e958c14b91876393aae4ff8a4afd919a"
+    },
+    "results/processed/nb07_expectation_residuals.csv": {
+      "rows": 36,
+      "sha256": "1c44af69c5fdcb6f2c763a3491c7e4591c3a85080b096fab9b9268cfe6218e06"
+    },
+    "results/processed/nb07_nonmonotonicity.csv": {
+      "rows": 1728,
+      "sha256": "b92bcb4594e8df4a49f25e0b9fdb5eb0391e430cb1b8ae4d1ba92b46ca263b8e"
+    },
+    "results/processed/nb07_reliability_ratio_distribution.csv": {
+      "rows": 24,
+      "sha256": "f073cc2caa4304d6af0feea2125f823b02dbfbec639bf111390c3c8e96f1997c"
+    },
+    "results/processed/nb07_nonadvantage_graphs.csv": {
+      "rows": 93,
+      "sha256": "40f216430687ff676a4ca449d851ae74a8253ddca735ca9f4bb3ddb52223fad1"
+    },
+    "results/processed/nb07_common_calibration.csv": {
+      "rows": 3,
+      "sha256": "280b573588965be7b7061f06c7588c127befa67126ef2bccc06a48f93f383326"
+    },
+    "results/raw/nb07_common_heldout_trials.csv": {
+      "rows": 14400,
+      "sha256": "6ba9d7044708c44125f50dbbe5b71553e439815b6e58d1a7bfb1194ff186a709"
+    },
+    "results/processed/nb07_common_heldout_summary.csv": {
+      "rows": 144,
+      "sha256": "af484cddc0ba2cac4d985d57416e21ed03908fbcd1cabfcef55ed927bf68cdc6"
+    }
+  }
+}

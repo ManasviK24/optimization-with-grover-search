@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it using the metadata below."
+title: "Optimization with Grover Search: Quantum Minimum Finding and MaxCut"
+type: software
+authors:
+  - given-names: Manasvi
+    family-names: Kumar
+    affiliation: Technische Universität Berlin
+abstract: >-
+  Mathematical and computational investigation of Grover adaptive search for
+  MaxCut, including quantum minimum finding, reversible objective evaluation,
+  analytical query complexity, numerical experiments and statistical analysis.
+keywords:
+  - quantum computing
+  - Grover search
+  - quantum minimum finding
+  - MaxCut
+  - combinatorial optimization
+  - scientific computing

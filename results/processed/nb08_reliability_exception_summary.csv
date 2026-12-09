@@ -1,0 +1,7 @@
+phase_weight,target,quantum_better,ties,classical_better
+1,0.5,256,32,0
+1,0.9,285,3,0
+1,0.95,286,1,1
+2,0.5,255,26,7
+2,0.9,283,4,1
+2,0.95,270,9,9

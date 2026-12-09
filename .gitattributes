@@ -1,0 +1,3 @@
+# Preserve exact bytes for research provenance checks.
+src/grover_maxcut.py -text
+results/** -text
