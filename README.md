@@ -311,6 +311,8 @@ View saved results directly or regenerate them in a separate working copy by run
 
 Project 13 · Quantum Information Theory and Quantum Computing · Winter Semester 2026/27
 
+This repository documents my individual mathematical and computational contribution to an ongoing paired academic project at Technische Universität Berlin. The final project presentation is pending.
+
 1. L. K. Grover, *A Fast Quantum Mechanical Algorithm for Database Search*, STOC, 1996. [arXiv:quant-ph/9605043](https://arxiv.org/abs/quant-ph/9605043).
 2. M. Boyer, G. Brassard, P. Høyer and A. Tapp, *Tight Bounds on Quantum Searching*, 1996. [arXiv:quant-ph/9605034](https://arxiv.org/abs/quant-ph/9605034), version 1.
 3. C. Dürr and P. Høyer, *A Quantum Algorithm for Finding the Minimum*, 1996. [arXiv:quant-ph/9607014](https://arxiv.org/abs/quant-ph/9607014), version 2 (1999).
