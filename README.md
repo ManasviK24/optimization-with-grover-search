@@ -18,7 +18,7 @@ The investigation combines mathematical derivations, a reusable Python implement
 For an undirected, unweighted graph $G=(V,E)$ with $n=|V|$, the binary MaxCut objective is
 
 $$
-C_G(x)=\sum_{\{u,v\}\in E}(x_u\oplus x_v),\qquad C^*=\max_{x\in\{0,1\}^n}C_G(x).
+C_G(x)=\sum_{\lbrace u,v\rbrace\in E}(x_u\oplus x_v),\qquad C^*=\max_{x\in\lbrace 0,1\rbrace^n}C_G(x).
 $$
 
 Fixing the first vertex assignment to zero removes global complement symmetry, leaving $N=2^{n-1}$ candidate assignments. The adaptive algorithm uses the current cut value as a threshold, marks strict improvements, applies randomized amplitude amplification and verifies each measured candidate before updating the incumbent.
